@@ -1,0 +1,158 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Data Flow Diagram" id="autism-care-dfd">
+    <mxGraphModel dx="1153" dy="835" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="entity-parent" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" value="&lt;b&gt;Parent/Caregiver&lt;/b&gt;&lt;br&gt;User input" vertex="1">
+          <mxGeometry height="60" width="140" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-admin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" value="&lt;b&gt;Admin&lt;/b&gt;&lt;br&gt;System management" vertex="1">
+          <mxGeometry height="60" width="140" x="80" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="process-auth" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="&lt;b&gt;1.0&lt;/b&gt;&lt;br&gt;&lt;b&gt;Authentication&lt;/b&gt;&lt;br&gt;Login/Register&lt;br&gt;JWT validation" vertex="1">
+          <mxGeometry height="80" width="140" x="300" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="process-chat" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="&lt;b&gt;2.0&lt;/b&gt;&lt;br&gt;&lt;b&gt;Chat Processing&lt;/b&gt;&lt;br&gt;Message handling&lt;br&gt;Session management" vertex="1">
+          <mxGeometry height="80" width="140" x="520" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="process-ai" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontStyle=1" value="&lt;b&gt;3.0&lt;/b&gt;&lt;br&gt;&lt;b&gt;AI/NLP Engine&lt;/b&gt;&lt;br&gt;Intent matching&lt;br&gt;Response generation" vertex="1">
+          <mxGeometry height="80" width="140" x="740" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="process-admin" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" value="&lt;b&gt;4.0&lt;/b&gt;&lt;br&gt;&lt;b&gt;Admin Management&lt;/b&gt;&lt;br&gt;User monitoring&lt;br&gt;Dataset editing" vertex="1">
+          <mxGeometry height="80" width="140" x="300" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="store-users" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;D1: Users&lt;/b&gt;&lt;br&gt;User credentials&lt;br&gt;Profile data" vertex="1">
+          <mxGeometry height="60" width="140" x="300" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="store-sessions" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;D2: Sessions&lt;/b&gt;&lt;br&gt;Chat sessions&lt;br&gt;Timestamps" vertex="1">
+          <mxGeometry height="60" width="140" x="520" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="store-conversations" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;D3: Conversations&lt;/b&gt;&lt;br&gt;Messages&lt;br&gt;Tags &amp; history" vertex="1">
+          <mxGeometry height="60" width="140" x="740" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="store-dataset" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;D4: Dataset&lt;/b&gt;&lt;br&gt;Intents (JSON)&lt;br&gt;Patterns &amp; responses" vertex="1">
+          <mxGeometry height="60" width="140" x="960" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="output-dashboard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="&lt;b&gt;Web Dashboard&lt;/b&gt;&lt;br&gt;Real-time display&lt;br&gt;React interface" vertex="1">
+          <mxGeometry height="60" width="140" x="520" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="output-admin-panel" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="&lt;b&gt;Admin Panel&lt;/b&gt;&lt;br&gt;Statistics&lt;br&gt;User management" vertex="1">
+          <mxGeometry height="60" width="140" x="300" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="flow1" edge="1" parent="1" source="entity-parent" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="process-auth" value="Login/Register&lt;br&gt;credentials">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow2" edge="1" parent="1" source="process-auth" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="store-users" value="Store/Verify&lt;br&gt;user data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow3" edge="1" parent="1" source="process-auth" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="process-chat" value="JWT token&lt;br&gt;user session">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow4" edge="1" parent="1" source="entity-parent" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0.899;exitY=0.046;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" target="process-chat" value="User message&lt;br&gt;query text">
+          <mxGeometry relative="1" x="-0.21" y="8" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="200" y="168" />
+              <mxPoint x="370" y="168" />
+              <mxPoint x="480" y="168.28" />
+            </Array>
+            <mxPoint x="220" y="168.28" as="sourcePoint" />
+            <mxPoint x="540.5025253169417" y="154.9957287525381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow5" edge="1" parent="1" source="process-chat" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="store-sessions" value="Create/Update&lt;br&gt;session">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow6" edge="1" parent="1" source="process-chat" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#d79b00;fontSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1" target="process-ai" value="User query&lt;br&gt;for processing">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow7" edge="1" parent="1" source="process-ai" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#d79b00;fontSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1" target="store-dataset" value="Read intents&lt;br&gt;patterns">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow8" edge="1" parent="1" source="process-ai" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#d79b00;fontSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1" target="store-conversations" value="Store message&lt;br&gt;+ tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow9" edge="1" parent="1" source="process-ai" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#d79b00;fontSize=10;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;fontStyle=1" target="process-chat" value="AI response&lt;br&gt;contextualized">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow10" edge="1" parent="1" source="process-chat" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="output-dashboard" value="Display messages&lt;br&gt;session history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow11" edge="1" parent="1" source="output-dashboard" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="entity-parent" value="Chat interface&lt;br&gt;responses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="80" />
+              <mxPoint x="260" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow12" edge="1" parent="1" source="entity-admin" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="process-admin" value="Admin login&lt;br&gt;credentials">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow13" edge="1" parent="1" source="process-admin" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="store-users" value="View users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow14" edge="1" parent="1" source="process-admin" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="store-sessions" value="View sessions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow15" edge="1" parent="1" source="process-admin" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="store-conversations" value="View history">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow16" edge="1" parent="1" source="process-admin" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#cc6600;fontSize=10;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;fontStyle=1" target="store-dataset" value="Edit intents&lt;br&gt;update patterns">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow17" edge="1" parent="1" source="process-admin" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="output-admin-panel" value="Statistics&lt;br&gt;reports">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow18" edge="1" parent="1" source="output-admin-panel" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="entity-admin" value="Admin UI&lt;br&gt;dashboard">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="660" />
+              <mxPoint x="260" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="feedback-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#999999;rotation=90;" value="&lt;i&gt;Feedback loop&lt;/i&gt;" vertex="1">
+          <mxGeometry height="30" width="80" x="40" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="parallel-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#666666;" value="&lt;b&gt;Parallel downstream processes&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="220" x="480" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;" value="" vertex="1">
+          <mxGeometry height="220" width="180" x="960" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1" value="&lt;b&gt;LEGEND&lt;/b&gt;" vertex="1">
+          <mxGeometry height="25" width="180" x="960" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-entity" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;" value="External Entity" vertex="1">
+          <mxGeometry height="25" width="150" x="975" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-process" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" value="Process" vertex="1">
+          <mxGeometry height="25" width="150" x="975" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-ai" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" value="AI Process" vertex="1">
+          <mxGeometry height="25" width="150" x="975" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-datastore" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" value="Data Store" vertex="1">
+          <mxGeometry height="25" width="150" x="975" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-output" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;" value="Output/Interface" vertex="1">
+          <mxGeometry height="25" width="150" x="975" y="225" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

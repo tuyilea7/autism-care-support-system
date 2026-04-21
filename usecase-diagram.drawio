@@ -1,0 +1,236 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Use Case Diagram" id="autism-care-usecase">
+    <mxGraphModel dx="1434" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- System Boundary -->
+        <mxCell id="system-boundary" value="&lt;b&gt;Autism Care Support System&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;strokeWidth=2;dashed=1;verticalAlign=top;fontSize=16;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="280" y="80" width="600" height="660" as="geometry" />
+        </mxCell>
+        
+        <!-- ACTORS -->
+        <!-- Parent/Caregiver -->
+        <mxCell id="actor-parent" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="120" y="250" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-parent-label" value="&lt;b&gt;Parent/Caregiver&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="90" y="340" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Admin -->
+        <mxCell id="actor-admin" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#666666;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="120" y="550" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-admin-label" value="&lt;b&gt;Admin&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="90" y="640" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- AI System (Secondary Actor) -->
+        <mxCell id="actor-ai" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="960" y="350" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-ai-label" value="&lt;b&gt;AI/NLP Engine&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="930" y="440" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- USE CASES -->
+        
+        <!-- Authentication (Gray) -->
+        <mxCell id="uc-register" value="Register account" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="340" y="110" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-login" value="Login / Authenticate" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="520" y="110" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Parent Use Cases (Blue) -->
+        <mxCell id="uc-ask-question" value="Ask question about&lt;br&gt;child's behavior" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="340" y="190" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-view-history" value="View chat history" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="520" y="190" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-new-session" value="Start new chat&lt;br&gt;session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="190" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-receive-guidance" value="Receive Rwanda-&lt;br&gt;contextualized guidance" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="340" y="270" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-manage-sessions" value="Manage chat&lt;br&gt;sessions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="520" y="270" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-delete-session" value="Delete chat session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="270" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- AI Use Cases (Orange) -->
+        <mxCell id="uc-process-query" value="Process natural&lt;br&gt;language query" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="340" y="360" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-match-intent" value="Match intent using&lt;br&gt;cosine similarity" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="520" y="360" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-select-response" value="Select appropriate&lt;br&gt;response" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="700" y="360" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Admin Use Cases (Green) -->
+        <mxCell id="uc-view-users" value="View all users" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="340" y="450" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-view-statistics" value="View system&lt;br&gt;statistics" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="520" y="450" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-view-conversations" value="View user chat&lt;br&gt;histories" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="450" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-edit-dataset" value="Edit dataset&lt;br&gt;(intents/responses)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="340" y="530" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-monitor-topics" value="Monitor top topics" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="520" y="530" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-manage-users" value="Manage user&lt;br&gt;accounts" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="530" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Shared Use Cases (Purple) -->
+        <mxCell id="uc-logout" value="Logout" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="430" y="620" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-view-profile" value="View profile" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="610" y="620" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- ASSOCIATIONS: Parent to Use Cases -->
+        <mxCell id="assoc1" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc2" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc3" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-ask-question">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc4" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-view-history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc5" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-new-session">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc6" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-receive-guidance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc7" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-manage-sessions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc8" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-delete-session">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc9" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc10" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-parent" target="uc-view-profile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- ASSOCIATIONS: Admin to Use Cases -->
+        <mxCell id="assoc11" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc12" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-view-users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc13" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-view-statistics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc14" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-view-conversations">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc15" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-edit-dataset">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc16" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-monitor-topics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc17" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-manage-users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc18" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc19" value="" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#666666;exitX=1;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-admin" target="uc-view-profile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- ASSOCIATIONS: AI to Use Cases -->
+        <mxCell id="assoc20" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#d79b00;exitX=0;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-ai" target="uc-process-query">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc21" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#d79b00;exitX=0;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-ai" target="uc-match-intent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="assoc22" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#d79b00;exitX=0;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor-ai" target="uc-select-response">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- INCLUDE/EXTEND Relationships -->
+        <!-- Ask question includes AI processing -->
+        <mxCell id="include1" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;html=1;strokeWidth=1;strokeColor=#d79b00;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=10;fontStyle=2" edge="1" parent="1" source="uc-ask-question" target="uc-process-query">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Process query includes match intent -->
+        <mxCell id="include2" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;html=1;strokeWidth=1;strokeColor=#d79b00;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;fontStyle=2" edge="1" parent="1" source="uc-process-query" target="uc-match-intent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Match intent includes select response -->
+        <mxCell id="include3" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;html=1;strokeWidth=1;strokeColor=#d79b00;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;fontStyle=2" edge="1" parent="1" source="uc-match-intent" target="uc-select-response">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Select response includes receive guidance -->
+        <mxCell id="include4" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="endArrow=open;html=1;strokeWidth=1;strokeColor=#6c8ebf;dashed=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontSize=10;fontStyle=2" edge="1" parent="1" source="uc-select-response" target="uc-receive-guidance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
