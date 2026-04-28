@@ -63,10 +63,22 @@ yarn-error.log*
 *.pt
 *.bin
 
+# Fine-tuned models (too large for GitHub)
+backend/models/
+backend/checkpoints/
+
 # Backup files
 *.bak
 *.backup
 *_backup_*.json
+backend/data/*_backup_*.json
+backend/data/*_FINAL_*.json
+backend/data/*_PRODUCTION_*.json
+backend/data/*_production_*.json
+backend/data/*_gold_standard.json
+backend/data/*_ml_ready_*.json
+backend/data/*_clean_*.json
+backend/data/*_70_intents.json
 
 # Test files
 backend/test_*.py
