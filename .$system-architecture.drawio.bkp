@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net" modified="2026-04-08T00:00:00.000Z" agent="5.0" version="21.6.5" etag="system-architecture" type="device">
+  <diagram name="System Architecture" id="system-arch">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- User Layer -->
+        <mxCell id="user-layer" value="&lt;b&gt;USER LAYER&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#333333;strokeWidth=2;verticalAlign=top;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="650" width="960" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="user-parent" value="Parent / Caregiver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="250" y="690" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user-admin" value="Admin" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="710" y="690" width="200" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Presentation Layer -->
+        <mxCell id="presentation-layer" value="&lt;b&gt;PRESENTATION LAYER&lt;/b&gt;&lt;br&gt;&lt;i&gt;User-facing interfaces — web browser&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4f1d4;strokeColor=#2d5016;strokeWidth=2;verticalAlign=top;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="500" width="960" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pres-login" value="Login page&lt;br&gt;&lt;i&gt;Auth entry point&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5e1;strokeColor=#2d5016;" vertex="1" parent="1">
+          <mxGeometry x="130" y="550" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pres-register" value="Register page&lt;br&gt;&lt;i&gt;New user signup&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5e1;strokeColor=#2d5016;" vertex="1" parent="1">
+          <mxGeometry x="360" y="550" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pres-chat" value="Chat interface&lt;br&gt;&lt;i&gt;Session + history&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5e1;strokeColor=#2d5016;" vertex="1" parent="1">
+          <mxGeometry x="590" y="550" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pres-admin" value="Admin dashboard&lt;br&gt;&lt;i&gt;Manage &amp; monitor&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5e1;strokeColor=#2d5016;" vertex="1" parent="1">
+          <mxGeometry x="820" y="550" width="200" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Network Layer -->
+        <mxCell id="network-layer" value="&lt;b&gt;NETWORK LAYER&lt;/b&gt;&lt;br&gt;&lt;i&gt;Communication protocols and security&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4e4f7;strokeColor=#1e3a5f;strokeWidth=2;verticalAlign=top;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="360" width="960" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="net-rest" value="REST API&lt;br&gt;(HTTPS)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1e3a5f;" vertex="1" parent="1">
+          <mxGeometry x="200" y="405" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="net-jwt" value="JWT&lt;br&gt;Authentication" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1e3a5f;" vertex="1" parent="1">
+          <mxGeometry x="480" y="405" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="net-flask" value="Flask REST&lt;br&gt;routing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1e3a5f;" vertex="1" parent="1">
+          <mxGeometry x="760" y="405" width="200" height="45" as="geometry" />
+        </mxCell>
+        
+        <!-- Application Layer -->
+        <mxCell id="app-layer" value="&lt;b&gt;APPLICATION LAYER&lt;/b&gt;&lt;br&gt;&lt;i&gt;Backend logic, AI processing — Flask (Python 3.9+)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8dff5;strokeColor=#4a1e7a;strokeWidth=2;verticalAlign=top;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="210" width="960" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="app-react" value="React.js&lt;br&gt;&lt;i&gt;Web dashboard&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#4a1e7a;" vertex="1" parent="1">
+          <mxGeometry x="130" y="260" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="app-flask" value="Flask backend&lt;br&gt;&lt;i&gt;API + logic&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#4a1e7a;" vertex="1" parent="1">
+          <mxGeometry x="360" y="260" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="app-ai" value="&lt;b&gt;AI / NLP module&lt;/b&gt;&lt;br&gt;&lt;i&gt;SentenceTransformer&lt;br&gt;all-MiniLM-L6-v2&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd699;strokeColor=#cc6600;strokeWidth=3;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="590" y="260" width="200" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Data Layer -->
+        <mxCell id="data-layer" value="&lt;b&gt;DATA LAYER&lt;/b&gt;&lt;br&gt;&lt;i&gt;Persistent storage and knowledge base&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5e6d3;strokeColor=#8b4513;strokeWidth=2;verticalAlign=top;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="50" width="960" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="data-users" value="Users table&lt;br&gt;&lt;i&gt;SQLite&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#8b4513;" vertex="1" parent="1">
+          <mxGeometry x="150" y="105" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="data-sessions" value="Sessions table&lt;br&gt;&lt;i&gt;SQLite&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#8b4513;" vertex="1" parent="1">
+          <mxGeometry x="370" y="105" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="data-conversations" value="Conversations table&lt;br&gt;&lt;i&gt;SQLite&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#8b4513;" vertex="1" parent="1">
+          <mxGeometry x="590" y="105" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="data-dataset" value="Dataset&lt;br&gt;&lt;i&gt;JSON (intents)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#8b4513;" vertex="1" parent="1">
+          <mxGeometry x="810" y="105" width="180" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Arrows -->
+        <mxCell id="arrow1" value="HTTP/HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="user-layer" target="presentation-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="presentation-layer" target="network-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="network-layer" target="app-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="app-layer" target="data-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

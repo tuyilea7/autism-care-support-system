@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="System Architecture" id="autism-care-architecture">
+    <mxGraphModel dx="1434" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- USER LAYER -->
+        <mxCell id="user-layer" value="&lt;b&gt;User layer&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;verticalAlign=top;fontSize=14;fontColor=#333333;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="140" y="640" width="880" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="user-parent" value="Parent / Caregiver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="240" y="680" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="user-admin" value="Admin" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="480" y="680" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- APPLICATION LAYER -->
+        <mxCell id="app-layer" value="&lt;b&gt;Application layer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;Cloud infrastructure and user interfaces&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;verticalAlign=top;fontSize=14;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="140" y="480" width="880" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="app-react" value="&lt;b&gt;React.js&lt;/b&gt;&lt;br&gt;Web dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="180" y="530" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="app-flask" value="&lt;b&gt;Flask Backend&lt;/b&gt;&lt;br&gt;Python API + logic" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="530" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="app-sqlite" value="&lt;b&gt;SQLite&lt;/b&gt;&lt;br&gt;Local database" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="540" y="530" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="app-ai" value="&lt;b&gt;AI chatbot&lt;/b&gt;&lt;br&gt;NLP advisory" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="720" y="530" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- NETWORK LAYER -->
+        <mxCell id="net-layer" value="&lt;b&gt;Network layer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;Data transport and brokering&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=top;fontSize=14;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="140" y="340" width="880" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="net-rest" value="&lt;b&gt;REST API (HTTPS)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="385" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="net-jwt" value="&lt;b&gt;JWT&lt;/b&gt;&lt;br&gt;Authentication" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="480" y="385" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="net-flask-route" value="&lt;b&gt;Flask routing&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="720" y="385" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- DATA LAYER -->
+        <mxCell id="data-layer" value="&lt;b&gt;Data layer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;Persistent storage and knowledge base&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;verticalAlign=top;fontSize=14;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="140" y="180" width="880" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="data-users" value="&lt;b&gt;Users table&lt;/b&gt;&lt;br&gt;SQLite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="180" y="230" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="data-sessions" value="&lt;b&gt;Sessions table&lt;/b&gt;&lt;br&gt;SQLite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="230" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="data-conversations" value="&lt;b&gt;Conversations table&lt;/b&gt;&lt;br&gt;SQLite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="540" y="230" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="data-dataset" value="&lt;b&gt;Dataset&lt;/b&gt;&lt;br&gt;JSON intents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="720" y="230" width="140" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- PERCEPTION LAYER -->
+        <mxCell id="perception-layer" value="&lt;b&gt;Perception layer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;font-weight:normal;&quot;&gt;AI model and processing&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontSize=14;align=left;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="140" y="40" width="880" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="perception-model" value="&lt;b&gt;SentenceTransformer&lt;/b&gt;&lt;br&gt;all-MiniLM-L6-v2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="85" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="perception-similarity" value="&lt;b&gt;Cosine similarity&lt;/b&gt;&lt;br&gt;Intent matching" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="480" y="85" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="perception-response" value="&lt;b&gt;Response selector&lt;/b&gt;&lt;br&gt;Rwanda-contextualized" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="720" y="85" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- ARROWS -->
+        <!-- User to App -->
+        <mxCell id="arrow1" value="HTTP/HTTPS" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;fontSize=10;" edge="1" parent="1" source="user-layer" target="app-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- App to Network -->
+        <mxCell id="arrow2" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="app-layer" target="net-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Network to Data -->
+        <mxCell id="arrow3" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="net-layer" target="data-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Data to Perception -->
+        <mxCell id="arrow4" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="data-layer" target="perception-layer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

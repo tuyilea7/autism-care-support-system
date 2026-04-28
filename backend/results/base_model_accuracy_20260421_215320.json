@@ -1,0 +1,142 @@
+{
+  "timestamp": "20260421_215320",
+  "model": "all-MiniLM-L6-v2 (base)",
+  "dataset": "autism_care.json",
+  "total_patterns": 4751,
+  "train_size": 3800,
+  "test_size": 951,
+  "metrics": {
+    "accuracy": 0.9316508937960042,
+    "precision": 0.9328146449281953,
+    "recall": 0.9316508937960042,
+    "f1_score": 0.9312648312822931,
+    "avg_confidence": 0.892030656337738
+  },
+  "confidence_distribution": {
+    "high": 870,
+    "medium": 73,
+    "low": 8
+  },
+  "per_intent_accuracy": {
+    "sleep_problems": {
+      "accuracy": 0.9636363636363636,
+      "correct": 53,
+      "total": 55
+    },
+    "financial_legal": {
+      "accuracy": 1.0,
+      "correct": 28,
+      "total": 28
+    },
+    "meltdown_crying_overwhelmed": {
+      "accuracy": 0.8840579710144928,
+      "correct": 61,
+      "total": 69
+    },
+    "self_injury_all_types": {
+      "accuracy": 0.9642857142857143,
+      "correct": 54,
+      "total": 56
+    },
+    "puberty_development": {
+      "accuracy": 1.0,
+      "correct": 27,
+      "total": 27
+    },
+    "fallback": {
+      "accuracy": 0.75,
+      "correct": 15,
+      "total": 20
+    },
+    "aggression_all_types": {
+      "accuracy": 0.8771929824561403,
+      "correct": 50,
+      "total": 57
+    },
+    "low_resource_help": {
+      "accuracy": 1.0,
+      "correct": 30,
+      "total": 30
+    },
+    "elopement_running": {
+      "accuracy": 0.98,
+      "correct": 49,
+      "total": 50
+    },
+    "goodbye": {
+      "accuracy": 0.7755102040816326,
+      "correct": 38,
+      "total": 49
+    },
+    "rwanda_resources": {
+      "accuracy": 1.0,
+      "correct": 31,
+      "total": 31
+    },
+    "greeting": {
+      "accuracy": 0.9,
+      "correct": 45,
+      "total": 50
+    },
+    "professional_help": {
+      "accuracy": 0.9655172413793104,
+      "correct": 28,
+      "total": 29
+    },
+    "school_problems": {
+      "accuracy": 0.8709677419354839,
+      "correct": 27,
+      "total": 31
+    },
+    "toilet_training": {
+      "accuracy": 0.9803921568627451,
+      "correct": 50,
+      "total": 51
+    },
+    "daily_routines": {
+      "accuracy": 0.9642857142857143,
+      "correct": 27,
+      "total": 28
+    },
+    "adult_transition": {
+      "accuracy": 0.9310344827586207,
+      "correct": 27,
+      "total": 29
+    },
+    "feeding_problems": {
+      "accuracy": 1.0,
+      "correct": 53,
+      "total": 53
+    },
+    "emergency_situations": {
+      "accuracy": 0.8461538461538461,
+      "correct": 33,
+      "total": 39
+    },
+    "communication_problems": {
+      "accuracy": 0.9642857142857143,
+      "correct": 54,
+      "total": 56
+    },
+    "cultural_concerns": {
+      "accuracy": 1.0,
+      "correct": 28,
+      "total": 28
+    },
+    "social_skills": {
+      "accuracy": 1.0,
+      "correct": 28,
+      "total": 28
+    },
+    "parent_support": {
+      "accuracy": 0.7307692307692307,
+      "correct": 19,
+      "total": 26
+    },
+    "diagnosis_questions": {
+      "accuracy": 1.0,
+      "correct": 31,
+      "total": 31
+    }
+  }
+}

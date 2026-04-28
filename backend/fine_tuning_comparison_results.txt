@@ -1,0 +1,8 @@
+FINE-TUNING COMPARISON RESULTS
+================================================================================
+
+Base Model Accuracy: 93.8%
+Fine-Tuned Model Accuracy: 93.8%
+Base Model Avg Time: 15ms
+Fine-Tuned Model Avg Time: 14ms
+Recommendation: REJECT

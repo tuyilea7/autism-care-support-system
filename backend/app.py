@@ -19,7 +19,7 @@ app.config["JWT_SECRET_KEY"] = os.environ.get("JWT_SECRET", "autism-care-secret-
 app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(hours=12)
 jwt = JWTManager(app)
 
-DATA_PATH = os.path.join(os.path.dirname(__file__), "data", "try_complete.json")
+DATA_PATH = os.path.join(os.path.dirname(__file__), "data", "autism_care.json")
 bot = AutismCareBot(DATA_PATH)
 init_db()
 
