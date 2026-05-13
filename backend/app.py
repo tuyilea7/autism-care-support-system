@@ -4,7 +4,7 @@ from flask_jwt_extended import (
     JWTManager, create_access_token,
     jwt_required, get_jwt_identity
 )
-from chatbot import AutismCareBot
+from chatbot_refined import AutismCareBotRefined
 from database import init_db, get_db
 from collections import Counter
 import bcrypt
@@ -20,7 +20,7 @@ app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(hours=12)
 jwt = JWTManager(app)
 
 DATA_PATH = os.path.join(os.path.dirname(__file__), "data", "autism_care.json")
-bot = AutismCareBot(DATA_PATH)
+bot = AutismCareBotRefined(DATA_PATH)
 init_db()
 
 
@@ -255,10 +255,20 @@ def chat():
             (user_id, session_id, user_message, now)
         )
 
-        # AI response
-        result = bot.get_response(user_message)
-        bot_response = result["response"]
-        tag = result["tag"]
+        # AI response (pass session_id for memory tracking)
+        try:
+            result = bot.get_response(user_message, session_id=session_id)
+            bot_response = result["response"]
+            tag = result["tag"]
+            
+            # Log escalation info for debugging (optional)
+            if "escalation_score" in result:
+                print(f"[Escalation] Score: {result['escalation_score']}, Level: {result['escalation_level']}, Breakdown: {result.get('score_breakdown', {})}")
+        except Exception as e:
+            print(f"Error in bot.get_response: {e}")
+            import traceback
+            traceback.print_exc()
+            return jsonify({"error": f"Chatbot error: {str(e)}"}), 500
 
         db.execute(
             "INSERT INTO conversations (user_id, session_id, role, message, tag, timestamp) "
